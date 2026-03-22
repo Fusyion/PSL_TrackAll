@@ -2,6 +2,7 @@
 ## Title: PSL Track All
 ## Notes: Adds a Track All button to the Crafting Orders browse page. Requires ProfessionShoppingList.
 ## Dependencies: ProfessionShoppingList
+## Author: T
 ## Version: 1.0.0
 
 PSL_TrackAll.lua
